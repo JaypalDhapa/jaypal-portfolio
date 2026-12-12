@@ -16,6 +16,8 @@
     href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
+  <!-- Devicon Full-Color Technology Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
 
   <!-- Tailwind CSS CDN (v4 Browser Build) -->
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
@@ -31,68 +33,20 @@
   <!-- Main Content Area (We will build Hero next) -->
   <main id="main-content">
     <!-- Hero Section -->
+<!-- Hero Section -->
 <section class="relative overflow-hidden py-14 sm:py-20 lg:py-28 border-b border-[#E7E2DC]">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
-        
-        <!-- Left Column: Value Proposition & CTAs -->
-        <div class="lg:col-span-7 text-left">
-          
-  
-          <!-- Main Headline -->
-          <h1 class="text-3xl sm:text-4xl lg:text-[3.25rem] font-bold tracking-tight text-[#1C1917] leading-[1.14]">
-            Modern, fast websites that help your business
-            <span class="text-[#C47E6A]">build trust and win clients.12</span>
-          </h1>
-  
-          <!-- Supporting Value Proposition -->
-          <p class="mt-6 text-base sm:text-lg text-[#57534E] leading-relaxed max-w-2xl">
-            Hi, I’m <strong class="font-semibold text-[#1C1917]">Jaypal Dhapa</strong> — a freelance web developer with 2+ years of experience crafting clean, responsive, and conversion-focused websites for businesses across India, the USA, UK, Canada, and Australia.
-          </p>
-  
-          <!-- Primary & Secondary CTA Buttons -->
-          <div class="mt-8 sm:mt-10 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
-            <a
-              href="contact.html"
-              class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg bg-[#C47E6A] text-white text-sm sm:text-base font-medium hover:bg-[#B06A56] transition-colors shadow-xs"
-            >
-              <span>Start a Project</span>
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-              </svg>
-            </a>
-  
-            <a
-              href="projects.html"
-              class="inline-flex items-center justify-center px-7 py-3.5 rounded-lg bg-transparent border border-[#D6CFC7] text-[#1C1917] text-sm sm:text-base font-medium hover:bg-[#F3EFEA] hover:border-[#C47E6A] transition-colors"
-            >
-              Explore Projects
-            </a>
-          </div>
-  
-          <!-- Credibility Strip -->
-          <div class="mt-10 pt-8 border-t border-[#E7E2DC] grid grid-cols-3 gap-4 sm:gap-8 max-w-lg">
-            <div>
-              <p class="text-xl sm:text-2xl font-bold text-[#1C1917]">2+ Years</p>
-              <p class="mt-0.5 text-xs sm:text-sm text-[#57534E]">Web Development</p>
-            </div>
-            <div>
-              <p class="text-xl sm:text-2xl font-bold text-[#1C1917]">100%</p>
-              <p class="mt-0.5 text-xs sm:text-sm text-[#57534E]">Responsive &amp; Fast</p>
-            </div>
-            <div>
-              <p class="text-xl sm:text-2xl font-bold text-[#1C1917]">Global</p>
-              <p class="mt-0.5 text-xs sm:text-sm text-[#57534E]">IN • US • UK • CA • AU 25</p>
-            </div>
-          </div>
-  
-        </div>
-  
-        <!-- Right Column: Profile Portrait -->
-       <!-- Right Column: Clean Circular Profile Portrait -->
-      <div class="lg:col-span-5 flex flex-col items-center lg:items-end">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 lg:gap-x-14 items-start">
+
+      <!-- 1. Headline -->
+      <h1 class="lg:col-start-1 lg:col-span-7 text-3xl sm:text-4xl lg:text-[3.25rem] font-bold tracking-tight text-[#1C1917] leading-[1.14]">
+       Let's Make Your Website Work
+        <span class="text-[#C47E6A]">Hard as You Do.</span>
+      </h1>
+
+      <!-- 2. Profile Picture (after headline on mobile, right column on desktop) -->
+      <div class="mt-8 lg:mt-0 flex flex-col items-center lg:items-end lg:col-start-8 lg:col-span-5 lg:row-start-1 lg:row-span-4 lg:self-center">
         <div class="flex flex-col items-center">
-          <!-- Circular Photo Frame -->
           <div class="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-[21rem] lg:h-[21rem] rounded-full p-2 bg-[#FAF8F6] border-2 border-[#C47E6A]/45 shadow-sm">
             <div class="w-full h-full rounded-full overflow-hidden bg-[#F3EFEA] border border-[#E7E2DC]">
               <img
@@ -103,7 +57,6 @@
             </div>
           </div>
 
-          <!-- Minimal Centered Identity Pill -->
           <div class="mt-5 inline-flex items-center gap-3 px-4 py-2 rounded-full bg-[#F3EFEA] border border-[#E7E2DC]">
             <span class="w-2 h-2 rounded-full bg-[#C47E6A]"></span>
             <p class="text-xs sm:text-sm font-medium text-[#1C1917]">
@@ -112,11 +65,1242 @@
           </div>
         </div>
       </div>
-  
+
+      <!-- 3. Description -->
+      <p class="mt-8 lg:mt-6 lg:col-start-1 lg:col-span-7 text-base sm:text-lg text-[#57534E] leading-relaxed max-w-2xl">
+        Hi, I’m <strong class="font-semibold text-[#1C1917]">Jaypal Dhapa</strong> — a freelance web developer with 2+ years of experience crafting clean, responsive, and conversion-focused websites for businesses across India, the USA, UK, Canada, and Australia.
+      </p>
+
+      <!-- 4. CTA Buttons -->
+      <div class="mt-8 sm:mt-10 lg:col-start-1 lg:col-span-7 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+        <a
+          href="contact.html"
+          class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg bg-[#C47E6A] text-white text-sm sm:text-base font-medium hover:bg-[#B06A56] transition-colors shadow-xs"
+        >
+          <span>Start a Project</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+          </svg>
+        </a>
+
+        <a
+          href="projects.html"
+          class="inline-flex items-center justify-center px-7 py-3.5 rounded-lg bg-transparent border border-[#D6CFC7] text-[#1C1917] text-sm sm:text-base font-medium hover:bg-[#F3EFEA] hover:border-[#C47E6A] transition-colors"
+        >
+          Explore Projects
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Credibility Strip (Directly Below Hero) -->
+<section class="bg-[#F3EFEA]/60 border-b border-[#E7E2DC] py-8">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-8 text-center sm:text-left divide-y sm:divide-y-0 sm:divide-x divide-[#E7E2DC]">
+      <div class="pt-4 first:pt-0 sm:pt-0 sm:px-6 first:sm:pl-0">
+        <p class="text-xl sm:text-2xl font-bold text-[#1C1917]">2+ Years</p>
+        <p class="mt-0.5 text-xs sm:text-sm text-[#57534E]">Web Development Experience</p>
+      </div>
+      <div class="pt-4 sm:pt-0 sm:px-6">
+        <p class="text-xl sm:text-2xl font-bold text-[#1C1917]">84+ Projects</p>
+        <p class="mt-0.5 text-xs sm:text-sm text-[#57534E]">Delivered Worldwide</p>
+      </div>
+      <div class="pt-4 sm:pt-0 sm:px-6 last:sm:pr-0">
+        <p class="text-xl sm:text-2xl font-bold text-[#1C1917]">Global Reach</p>
+        <p class="mt-0.5 text-xs sm:text-sm text-[#57534E]">IN • US • UK • CA • AU</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
+
+<!-- Section 4: Introduction & Services Overview -->
+<section id="services-overview" class="py-16 sm:py-20 lg:py-24 border-b border-[#E7E2DC]">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <!-- Part A: Business-Focused Introduction -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start pb-12 sm:pb-16 border-b border-[#E7E2DC]">
+      <div class="lg:col-span-5">
+        <p class="text-xs font-semibold uppercase tracking-[0.16em] text-[#C47E6A]">
+          Introduction &amp; Services
+        </p>
+        <h2 class="mt-3 text-2xl sm:text-3xl lg:text-[2.15rem] font-bold tracking-tight text-[#1C1917] leading-tight">
+          Engineering modern websites built for speed, clarity, and growth.
+        </h2>
+      </div>
+
+      <div class="lg:col-span-7 space-y-4 text-base text-[#57534E] leading-relaxed">
+        <p>
+          Currently pursuing my <strong class="font-semibold text-[#1C1917]">Bachelor’s degree in Computer Science</strong> with <strong class="font-semibold text-[#1C1917]">84+ website projects delivered worldwide</strong>, I combine strong computer science fundamentals with modern web technologies to build reliable, high-performing digital products.
+        </p>
+        <p>
+          Whether you are launching a new venture or upgrading an outdated site, my focus is simple: clean architecture, responsive layouts, and thoughtful user experience that turns visitors into real inquiries.
+        </p>
+        <div class="pt-2">
+          <a
+            href="about.html"
+            class="inline-flex items-center gap-2 text-sm font-semibold text-[#1C1917] hover:text-[#C47E6A] transition-colors group"
+          >
+            <span>More about my background &amp; approach</span>
+            <svg class="w-4 h-4 text-[#C47E6A] group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Part B: 4 Core Services Grid -->
+    <div class="mt-12 sm:mt-16 grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+      
+      <!-- Service 01 -->
+      <article class="group rounded-2xl bg-[#F3EFEA] border border-[#E7E2DC] hover:border-[#C47E6A]/60 p-7 sm:p-8 transition-colors">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-semibold tracking-widest uppercase text-[#C47E6A]">01</span>
+          <span class="text-xs font-medium text-[#57534E]">Most Popular</span>
+        </div>
+        <h3 class="mt-4 text-xl font-bold text-[#1C1917] group-hover:text-[#C47E6A] transition-colors">
+          Business Websites
+        </h3>
+        <p class="mt-3 text-sm sm:text-base text-[#57534E] leading-relaxed">
+          Complete, multi-page websites tailored for companies, studios, clinics, and service providers—designed to build immediate trust and convert visitors into paying clients.
+        </p>
+        <div class="mt-6 pt-5 border-t border-[#E7E2DC] flex items-center justify-between text-xs font-medium text-[#57534E]">
+          <span>Custom Design • SEO-Ready • Mobile-First</span>
+          <a href="services.html" class="text-[#1C1917] group-hover:text-[#C47E6A] font-semibold transition-colors">
+            Details →
+          </a>
+        </div>
+      </article>
+
+      <!-- Service 02 -->
+      <article class="group rounded-2xl bg-[#F3EFEA] border border-[#E7E2DC] hover:border-[#C47E6A]/60 p-7 sm:p-8 transition-colors">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-semibold tracking-widest uppercase text-[#C47E6A]">02</span>
+          <span class="text-xs font-medium text-[#57534E]">Conversion Focused</span>
+        </div>
+        <h3 class="mt-4 text-xl font-bold text-[#1C1917] group-hover:text-[#C47E6A] transition-colors">
+          High-Converting Landing Pages
+        </h3>
+        <p class="mt-3 text-sm sm:text-base text-[#57534E] leading-relaxed">
+          Focused, fast-loading campaign and product pages structured around clear messaging, strong hierarchy, and frictionless inquiry flows.
+        </p>
+        <div class="mt-6 pt-5 border-t border-[#E7E2DC] flex items-center justify-between text-xs font-medium text-[#57534E]">
+          <span>Fast Load Speed • Clear CTAs • Lead Capture</span>
+          <a href="services.html" class="text-[#1C1917] group-hover:text-[#C47E6A] font-semibold transition-colors">
+            Details →
+          </a>
+        </div>
+      </article>
+
+      <!-- Service 03 -->
+      <article class="group rounded-2xl bg-[#F3EFEA] border border-[#E7E2DC] hover:border-[#C47E6A]/60 p-7 sm:p-8 transition-colors">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-semibold tracking-widest uppercase text-[#C47E6A]">03</span>
+          <span class="text-xs font-medium text-[#57534E]">Personal &amp; Creative</span>
+        </div>
+        <h3 class="mt-4 text-xl font-bold text-[#1C1917] group-hover:text-[#C47E6A] transition-colors">
+          Portfolio &amp; Brand Websites
+        </h3>
+        <p class="mt-3 text-sm sm:text-base text-[#57534E] leading-relaxed">
+          Minimal, editorial websites for founders, consultants, photographers, and professionals who want an authoritative online presence.
+        </p>
+        <div class="mt-6 pt-5 border-t border-[#E7E2DC] flex items-center justify-between text-xs font-medium text-[#57534E]">
+          <span>Clean Visuals • Gallery Ready • Responsive</span>
+          <a href="services.html" class="text-[#1C1917] group-hover:text-[#C47E6A] font-semibold transition-colors">
+            Details →
+          </a>
+        </div>
+      </article>
+
+      <!-- Service 04 -->
+      <article class="group rounded-2xl bg-[#F3EFEA] border border-[#E7E2DC] hover:border-[#C47E6A]/60 p-7 sm:p-8 transition-colors">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-semibold tracking-widest uppercase text-[#C47E6A]">04</span>
+          <span class="text-xs font-medium text-[#57534E]">Tailored Builds</span>
+        </div>
+        <h3 class="mt-4 text-xl font-bold text-[#1C1917] group-hover:text-[#C47E6A] transition-colors">
+          Custom Web Solutions &amp; Redesigns
+        </h3>
+        <p class="mt-3 text-sm sm:text-base text-[#57534E] leading-relaxed">
+          Modernizing outdated websites, improving speed and UI polish, and building interactive frontend features with clean, maintainable code.
+        </p>
+        <div class="mt-6 pt-5 border-t border-[#E7E2DC] flex items-center justify-between text-xs font-medium text-[#57534E]">
+          <span>UI Upgrades • Performance • Clean Code</span>
+          <a href="services.html" class="text-[#1C1917] group-hover:text-[#C47E6A] font-semibold transition-colors">
+            Details →
+          </a>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- Bottom Section Action -->
+    <div class="mt-10 sm:mt-12 flex flex-col sm:flex-row items-center justify-between gap-4 pt-6">
+      <p class="text-sm text-[#57534E]">
+        Not sure which option fits your business best?
+      </p>
+      <a
+        href="services.html"
+        class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-transparent border border-[#D6CFC7] text-sm font-semibold text-[#1C1917] hover:bg-[#F3EFEA] hover:border-[#C47E6A] transition-colors"
+      >
+        <span>View All Services</span>
+        <svg class="w-4 h-4 text-[#C47E6A]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+        </svg>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- Section 5: Featured Projects -->
+<section id="featured-projects" class="py-16 sm:py-20 lg:py-24 bg-[#F3EFEA]/45 border-b border-[#E7E2DC]">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <!-- Section Header -->
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-12 border-b border-[#E7E2DC]">
+      <div class="max-w-2xl">
+        <p class="text-xs font-semibold uppercase tracking-[0.16em] text-[#C47E6A]">
+          Selected Work
+        </p>
+        <h2 class="mt-3 text-2xl sm:text-3xl lg:text-[2.15rem] font-bold tracking-tight text-[#1C1917] leading-tight">
+          Featured client websites &amp; recent builds.
+        </h2>
+        <p class="mt-3 text-base text-[#57534E] leading-relaxed">
+          Browse multi-screen previews of recent websites built with clean architecture, responsive layouts, and fast load times.
+        </p>
+      </div>
+
+      <a
+        href="projects.html"
+        class="inline-flex items-center gap-2 text-sm font-semibold text-[#1C1917] hover:text-[#C47E6A] transition-colors shrink-0 group"
+      >
+        <span>View All Projects</span>
+        <svg class="w-4 h-4 text-[#C47E6A] group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+        </svg>
+      </a>
+    </div>
+
+    <!-- Projects Stack -->
+    <div class="mt-12 space-y-10 sm:space-y-12">
+
+      <!-- Project 1 -->
+      <article class="rounded-2xl bg-[#FAF8F6] border border-[#E7E2DC] p-6 sm:p-8 lg:p-10 shadow-2xs">
+        <!-- 1. Top Row: Project Name + Live Preview Button -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-[#E7E2DC]">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-[#C47E6A]">
+              Photography &amp; Modeling Studio
+            </span>
+            <h3 class="mt-1 text-xl sm:text-2xl font-bold text-[#1C1917]">
+              Siddharth Modeling Studio
+            </h3>
+          </div>
+
+          <a
+            href="https://example.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-[#C47E6A] text-white text-sm font-medium hover:bg-[#B06A56] transition-colors shrink-0 self-start sm:self-auto"
+          >
+            <span>Live Preview</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5h5v5M19 5l-9 9M5 9v10h10" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- 2. Multi-Thumbnail Image Carousel (Add unlimited <img> slides inside .project-slides) -->
+        <div class="project-carousel relative mt-6 group" data-carousel>
+          <div class="relative overflow-hidden rounded-xl bg-[#F3EFEA] border border-[#E7E2DC] aspect-[16/9] sm:aspect-[21/10]">
+            <div class="project-slides flex h-full transition-transform duration-300 ease-out">
+              <img
+                src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1400&q=80"
+                alt="Siddharth Modeling Studio Homepage Preview"
+                class="w-full h-full object-cover shrink-0"
+              />
+              <img
+                src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=1400&q=80"
+                alt="Siddharth Modeling Studio Gallery Section Preview"
+                class="w-full h-full object-cover shrink-0"
+              />
+              <img
+                src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=1400&q=80"
+                alt="Siddharth Modeling Studio Mobile Responsive View"
+                class="w-full h-full object-cover shrink-0"
+              />
+            </div>
+
+            <!-- Left Arrow Button -->
+            <button
+              type="button"
+              data-carousel-prev
+              aria-label="Previous screenshot"
+              class="absolute left-3 sm:left-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-[#FAF8F6]/95 border border-[#E7E2DC] text-[#1C1917] flex items-center justify-center shadow-sm hover:bg-[#C47E6A] hover:text-white hover:border-[#C47E6A] transition-colors cursor-pointer"
+            >
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+              </svg>
+            </button>
+
+            <!-- Right Arrow Button -->
+            <button
+              type="button"
+              data-carousel-next
+              aria-label="Next screenshot"
+              class="absolute right-3 sm:right-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-[#FAF8F6]/95 border border-[#E7E2DC] text-[#1C1917] flex items-center justify-center shadow-sm hover:bg-[#C47E6A] hover:text-white hover:border-[#C47E6A] transition-colors cursor-pointer"
+            >
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+              </svg>
+            </button>
+
+            <!-- Slide Counter Pill -->
+            <div class="absolute bottom-3 right-3 px-3 py-1 rounded-full bg-[#1C1917]/80 text-white text-xs font-medium backdrop-blur-xs">
+              <span data-carousel-current>1</span> / <span data-carousel-total>3</span>
+            </div>
+          </div>
+
+          <!-- Navigation Dots (Auto-generated by JS based on image count) -->
+          <div data-carousel-dots class="mt-3 flex items-center justify-center gap-2"></div>
+        </div>
+
+        <!-- 3. Description & Tech Tags -->
+        <div class="mt-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <p class="text-sm sm:text-base text-[#57534E] leading-relaxed max-w-3xl">
+            Editorial portfolio and client booking website featuring a multi-column staggered masonry showcase, custom brand palette, and responsive gallery experience optimized for fast mobile browsing.
+          </p>
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            <span class="px-3 py-1 rounded-md bg-[#F3EFEA] border border-[#E7E2DC] text-xs font-medium text-[#1C1917]">HTML5</span>
+            <span class="px-3 py-1 rounded-md bg-[#F3EFEA] border border-[#E7E2DC] text-xs font-medium text-[#1C1917]">Tailwind CSS</span>
+            <span class="px-3 py-1 rounded-md bg-[#F3EFEA] border border-[#E7E2DC] text-xs font-medium text-[#1C1917]">Vanilla JS</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="rounded-2xl bg-[#FAF8F6] border border-[#E7E2DC] p-6 sm:p-8 lg:p-10 shadow-2xs">
+        <!-- 1. Top Row: Project Name + Live Preview Button -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-[#E7E2DC]">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-[#C47E6A]">
+              Creative Studio Website
+            </span>
+            <h3 class="mt-1 text-xl sm:text-2xl font-bold text-[#1C1917]">
+              Tirth Modelling Studio
+            </h3>
+          </div>
+
+          <a
+            href="https://example.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-[#C47E6A] text-white text-sm font-medium hover:bg-[#B06A56] transition-colors shrink-0 self-start sm:self-auto"
+          >
+            <span>Live Preview</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5h5v5M19 5l-9 9M5 9v10h10" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- 2. Multi-Thumbnail Image Carousel -->
+        <div class="project-carousel relative mt-6 group" data-carousel>
+          <div class="relative overflow-hidden rounded-xl bg-[#F3EFEA] border border-[#E7E2DC] aspect-[16/9] sm:aspect-[21/10]">
+            <div class="project-slides flex h-full transition-transform duration-300 ease-out">
+              <img
+                src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=1400&q=80"
+                alt="Tirth Modelling Studio Homepage Preview"
+                class="w-full h-full object-cover shrink-0"
+              />
+              <img
+                src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1400&q=80"
+                alt="Tirth Modelling Studio Services & Booking Preview"
+                class="w-full h-full object-cover shrink-0"
+              />
+              <img
+                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=80"
+                alt="Tirth Modelling Studio Lightbox Gallery Preview"
+                class="w-full h-full object-cover shrink-0"
+              />
+            </div>
+
+            <!-- Left Arrow Button -->
+            <button
+              type="button"
+              data-carousel-prev
+              aria-label="Previous screenshot"
+              class="absolute left-3 sm:left-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-[#FAF8F6]/95 border border-[#E7E2DC] text-[#1C1917] flex items-center justify-center shadow-sm hover:bg-[#C47E6A] hover:text-white hover:border-[#C47E6A] transition-colors cursor-pointer"
+            >
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+              </svg>
+            </button>
+
+            <!-- Right Arrow Button -->
+            <button
+              type="button"
+              data-carousel-next
+              aria-label="Next screenshot"
+              class="absolute right-3 sm:right-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-[#FAF8F6]/95 border border-[#E7E2DC] text-[#1C1917] flex items-center justify-center shadow-sm hover:bg-[#C47E6A] hover:text-white hover:border-[#C47E6A] transition-colors cursor-pointer"
+            >
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+              </svg>
+            </button>
+
+            <!-- Slide Counter Pill -->
+            <div class="absolute bottom-3 right-3 px-3 py-1 rounded-full bg-[#1C1917]/80 text-white text-xs font-medium backdrop-blur-xs">
+              <span data-carousel-current>1</span> / <span data-carousel-total>3</span>
+            </div>
+          </div>
+
+          <div data-carousel-dots class="mt-3 flex items-center justify-center gap-2"></div>
+        </div>
+
+        <!-- 3. Description & Tech Tags -->
+        <div class="mt-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <p class="text-sm sm:text-base text-[#57534E] leading-relaxed max-w-3xl">
+            Minimalist Swiss-inspired studio website with category-filtered portfolio galleries, full-screen image lightbox, and direct client booking inquiries.
+          </p>
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            <span class="px-3 py-1 rounded-md bg-[#F3EFEA] border border-[#E7E2DC] text-xs font-medium text-[#1C1917]">HTML5</span>
+            <span class="px-3 py-1 rounded-md bg-[#F3EFEA] border border-[#E7E2DC] text-xs font-medium text-[#1C1917]">CSS3</span>
+            <span class="px-3 py-1 rounded-md bg-[#F3EFEA] border border-[#E7E2DC] text-xs font-medium text-[#1C1917]">Vanilla JS</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="rounded-2xl bg-[#FAF8F6] border border-[#E7E2DC] p-6 sm:p-8 lg:p-10 shadow-2xs">
+        <!-- 1. Top Row: Project Name + Live Preview Button -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-[#E7E2DC]">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-[#C47E6A]">
+              Commercial Photography &amp; Events
+            </span>
+            <h3 class="mt-1 text-xl sm:text-2xl font-bold text-[#1C1917]">
+              Sagar Photo Fashion
+            </h3>
+          </div>
+
+          <a
+            href="https://example.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-[#C47E6A] text-white text-sm font-medium hover:bg-[#B06A56] transition-colors shrink-0 self-start sm:self-auto"
+          >
+            <span>Live Preview</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5h5v5M19 5l-9 9M5 9v10h10" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- 2. Multi-Thumbnail Image Carousel -->
+        <div class="project-carousel relative mt-6 group" data-carousel>
+          <div class="relative overflow-hidden rounded-xl bg-[#F3EFEA] border border-[#E7E2DC] aspect-[16/9] sm:aspect-[21/10]">
+            <div class="project-slides flex h-full transition-transform duration-300 ease-out">
+              <img
+                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=80"
+                alt="Sagar Photo Fashion Homepage Preview"
+                class="w-full h-full object-cover shrink-0"
+              />
+              <img
+                src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1400&q=80"
+                alt="Sagar Photo Fashion Services & Reviews Preview"
+                class="w-full h-full object-cover shrink-0"
+              />
+              <img
+                src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=1400&q=80"
+                alt="Sagar Photo Fashion WhatsApp Booking & Live Stream Section"
+                class="w-full h-full object-cover shrink-0"
+              />
+            </div>
+
+            <!-- Left Arrow Button -->
+            <button
+              type="button"
+              data-carousel-prev
+              aria-label="Previous screenshot"
+              class="absolute left-3 sm:left-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-[#FAF8F6]/95 border border-[#E7E2DC] text-[#1C1917] flex items-center justify-center shadow-sm hover:bg-[#C47E6A] hover:text-white hover:border-[#C47E6A] transition-colors cursor-pointer"
+            >
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+              </svg>
+            </button>
+
+            <!-- Right Arrow Button -->
+            <button
+              type="button"
+              data-carousel-next
+              aria-label="Next screenshot"
+              class="absolute right-3 sm:right-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-[#FAF8F6]/95 border border-[#E7E2DC] text-[#1C1917] flex items-center justify-center shadow-sm hover:bg-[#C47E6A] hover:text-white hover:border-[#C47E6A] transition-colors cursor-pointer"
+            >
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+              </svg>
+            </button>
+
+            <!-- Slide Counter Pill -->
+            <div class="absolute bottom-3 right-3 px-3 py-1 rounded-full bg-[#1C1917]/80 text-white text-xs font-medium backdrop-blur-xs">
+              <span data-carousel-current>1</span> / <span data-carousel-total>3</span>
+            </div>
+          </div>
+
+          <div data-carousel-dots class="mt-3 flex items-center justify-center gap-2"></div>
+        </div>
+
+        <!-- 3. Description & Tech Tags -->
+        <div class="mt-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <p class="text-sm sm:text-base text-[#57534E] leading-relaxed max-w-3xl">
+            Full-featured business website showcasing 12 photography and film services, client reviews, YouTube live stream integration, and instant WhatsApp booking flow.
+          </p>
+          <div class="flex flex-wrap items-center gap-2 shrink-0">
+            <span class="px-3 py-1 rounded-md bg-[#F3EFEA] border border-[#E7E2DC] text-xs font-medium text-[#1C1917]">HTML5</span>
+            <span class="px-3 py-1 rounded-md bg-[#F3EFEA] border border-[#E7E2DC] text-xs font-medium text-[#1C1917]">CSS3</span>
+            <span class="px-3 py-1 rounded-md bg-[#F3EFEA] border border-[#E7E2DC] text-xs font-medium text-[#1C1917]">JavaScript</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- Bottom CTA to Full Portfolio Page -->
+    <div class="mt-12 text-center">
+      <a
+        href="projects.html"
+        class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg bg-[#1C1917] text-white text-sm font-medium hover:bg-[#C47E6A] transition-colors"
+      >
+        <span>Explore Full Project Archive</span>
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+        </svg>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- Section 6: Why Work With Me -->
+<section id="why-work-with-me" class="py-16 sm:py-20 lg:py-24 border-b border-[#E7E2DC]">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+      
+      <!-- Left Column: Section Intro -->
+      <div class="lg:col-span-4">
+        <p class="text-xs font-semibold uppercase tracking-[0.16em] text-[#C47E6A]">
+          Why Work With Me
+        </p>
+        <h2 class="mt-3 text-2xl sm:text-3xl font-bold tracking-tight text-[#1C1917] leading-tight">
+          Built with engineering discipline, focused on business outcomes.
+        </h2>
+        <p class="mt-4 text-sm sm:text-base text-[#57534E] leading-relaxed">
+          You work directly with the developer building your website—no middlemen, no bloated page builders, and no missed deadlines.
+        </p>
+        <div class="mt-6">
+          <a
+            href="contact.html"
+            class="inline-flex items-center gap-2 text-sm font-semibold text-[#C47E6A] hover:text-[#B06A56] transition-colors group"
+          >
+            <span>Discuss your project</span>
+            <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Column: 4 Core Pillars Grid -->
+      <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-6">
+        
+        <!-- Pillar 1 -->
+        <div class="rounded-2xl bg-[#F3EFEA]/70 border border-[#E7E2DC] p-6 sm:p-7">
+          <div class="w-10 h-10 rounded-lg bg-[#C47E6A]/12 text-[#C47E6A] flex items-center justify-center">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+          </div>
+          <h3 class="mt-5 text-lg font-bold text-[#1C1917]">
+            Clean, Lightweight Code
+          </h3>
+          <p class="mt-2 text-sm text-[#57534E] leading-relaxed">
+            Every website is hand-crafted with modern semantic HTML, Tailwind CSS, and clean JavaScript—resulting in fast load speeds, smooth responsiveness, and zero template bloat.
+          </p>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="rounded-2xl bg-[#F3EFEA]/70 border border-[#E7E2DC] p-6 sm:p-7">
+          <div class="w-10 h-10 rounded-lg bg-[#C47E6A]/12 text-[#C47E6A] flex items-center justify-center">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="mt-5 text-lg font-bold text-[#1C1917]">
+            Proven Global Experience
+          </h3>
+          <p class="mt-2 text-sm text-[#57534E] leading-relaxed">
+            With 84+ website projects completed across India, the USA, UK, Canada, and Australia, I understand international design standards, clear communication, and timezone flexibility.
+          </p>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="rounded-2xl bg-[#F3EFEA]/70 border border-[#E7E2DC] p-6 sm:p-7">
+          <div class="w-10 h-10 rounded-lg bg-[#C47E6A]/12 text-[#C47E6A] flex items-center justify-center">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="mt-5 text-lg font-bold text-[#1C1917]">
+            Conversion-First Structure
+          </h3>
+          <p class="mt-2 text-sm text-[#57534E] leading-relaxed">
+            A good-looking site is only half the job. I structure typography, visual hierarchy, and call-to-actions so visitors immediately understand your offer and reach out.
+          </p>
+        </div>
+
+        <!-- Pillar 4 -->
+        <div class="rounded-2xl bg-[#F3EFEA]/70 border border-[#E7E2DC] p-6 sm:p-7">
+          <div class="w-10 h-10 rounded-lg bg-[#C47E6A]/12 text-[#C47E6A] flex items-center justify-center">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+            </svg>
+          </div>
+          <h3 class="mt-5 text-lg font-bold text-[#1C1917]">
+            Direct &amp; Transparent Updates
+          </h3>
+          <p class="mt-2 text-sm text-[#57534E] leading-relaxed">
+            From initial scope to live preview links during development, you stay informed at every milestone with clear timelines and reliable post-launch support.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Section 7: Development Process -->
+<section id="process" class="py-16 sm:py-20 lg:py-24 bg-[#F3EFEA]/45 border-b border-[#E7E2DC]">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <!-- Section Header -->
+    <div class="max-w-2xl">
+      <p class="text-xs font-semibold uppercase tracking-[0.16em] text-[#C47E6A]">
+        Development Process
+      </p>
+      <h2 class="mt-3 text-2xl sm:text-3xl lg:text-[2.15rem] font-bold tracking-tight text-[#1C1917] leading-tight">
+        A straightforward 4-step workflow from idea to launch.
+      </h2>
+      <p class="mt-3 text-base text-[#57534E] leading-relaxed">
+        Every project follows a structured, transparent process so you always know what is being built and when it will be ready.
+      </p>
+    </div>
+
+    <!-- 4-Step Grid -->
+    <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      
+      <!-- Step 01 -->
+      <div class="relative rounded-2xl bg-[#FAF8F6] border border-[#E7E2DC] p-6 sm:p-7 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#C47E6A] text-white text-xs font-bold tracking-wider">
+              01
+            </span>
+            <span class="text-xs font-medium text-[#57534E]">Stage One</span>
+          </div>
+          <h3 class="mt-6 text-lg font-bold text-[#1C1917]">
+            Discovery &amp; Scope
+          </h3>
+          <p class="mt-2.5 text-sm text-[#57534E] leading-relaxed">
+            We discuss your business goals, target audience, required pages, and features—finalizing a clear timeline and project scope upfront.
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-[#E7E2DC] text-xs font-medium text-[#57534E]">
+          Clear Roadmap &amp; Quote
+        </div>
+      </div>
+
+      <!-- Step 02 -->
+      <div class="relative rounded-2xl bg-[#FAF8F6] border border-[#E7E2DC] p-6 sm:p-7 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#C47E6A] text-white text-xs font-bold tracking-wider">
+              02
+            </span>
+            <span class="text-xs font-medium text-[#57534E]">Stage Two</span>
+          </div>
+          <h3 class="mt-6 text-lg font-bold text-[#1C1917]">
+            Structure &amp; Design
+          </h3>
+          <p class="mt-2.5 text-sm text-[#57534E] leading-relaxed">
+            I plan the page layout, typography, and visual hierarchy around your brand identity so visitors navigate effortlessly and take action.
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-[#E7E2DC] text-xs font-medium text-[#57534E]">
+          Wireframe &amp; Brand Alignment
+        </div>
+      </div>
+
+      <!-- Step 03 -->
+      <div class="relative rounded-2xl bg-[#FAF8F6] border border-[#E7E2DC] p-6 sm:p-7 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#C47E6A] text-white text-xs font-bold tracking-wider">
+              03
+            </span>
+            <span class="text-xs font-medium text-[#57534E]">Stage Three</span>
+          </div>
+          <h3 class="mt-6 text-lg font-bold text-[#1C1917]">
+            Clean Development
+          </h3>
+          <p class="mt-2.5 text-sm text-[#57534E] leading-relaxed">
+            I build your site using semantic HTML, Tailwind CSS, and modern JavaScript—sharing live staging links so you can review progress in real time.
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-[#E7E2DC] text-xs font-medium text-[#57534E]">
+          Live Preview Updates
+        </div>
+      </div>
+
+      <!-- Step 04 -->
+      <div class="relative rounded-2xl bg-[#FAF8F6] border border-[#E7E2DC] p-6 sm:p-7 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-[#C47E6A] text-white text-xs font-bold tracking-wider">
+              04
+            </span>
+            <span class="text-xs font-medium text-[#57534E]">Stage Four</span>
+          </div>
+          <h3 class="mt-6 text-lg font-bold text-[#1C1917]">
+            Testing &amp; Launch
+          </h3>
+          <p class="mt-2.5 text-sm text-[#57534E] leading-relaxed">
+            Every page is tested across mobile, tablet, and desktop screens for speed and SEO readiness before deploying smoothly to your domain.
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-[#E7E2DC] text-xs font-medium text-[#57534E]">
+          Deployment &amp; Handover
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- Section 8: Technologies & Skills -->
+<section id="technologies" class="py-16 sm:py-20 lg:py-24 border-b border-[#E7E2DC]">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <!-- Section Header -->
+    <div class="max-w-2xl">
+      <p class="text-xs font-semibold uppercase tracking-[0.16em] text-[#C47E6A]">
+        Technologies &amp; Capabilities
+      </p>
+      <h2 class="mt-3 text-2xl sm:text-3xl lg:text-[2.15rem] font-bold tracking-tight text-[#1C1917] leading-tight">
+        Modern tech stack for fast, scalable, and intelligent web solutions.
+      </h2>
+      <p class="mt-3 text-base text-[#57534E] leading-relaxed">
+        From lightweight marketing sites to full-stack web applications, cloud deployment, and AI integrations—built with reliable, industry-standard tools.
+      </p>
+    </div>
+
+    <!-- Categorized Tech Stack Groups -->
+    <div class="mt-12 space-y-10">
+
+      <!-- Category 1: Frontend & Modern UI -->
+      <div>
+        <h3 class="text-xs font-semibold uppercase tracking-[0.14em] text-[#57534E] mb-4">
+          Frontend &amp; User Interface
+        </h3>
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3.5 sm:gap-4">
+          
+          <div class="flex items-center gap-3 px-4 py-3.5 rounded-xl bg-[#F3EFEA]/75 border border-[#E7E2DC] hover:border-[#C47E6A]/60 transition-colors">
+            <i class="devicon-html5-plain colored text-2xl shrink-0" aria-hidden="true"></i>
+            <span class="text-sm font-semibold text-[#1C1917]">HTML5</span>
+          </div>
+
+          <div class="flex items-center gap-3 px-4 py-3.5 rounded-xl bg-[#F3EFEA]/75 border border-[#E7E2DC] hover:border-[#C47E6A]/60 transition-colors">
+            <i class="devicon-css3-plain colored text-2xl shrink-0" aria-hidden="true"></i>
+            <span class="text-sm font-semibold text-[#1C1917]">CSS3</span>
+          </div>
+
+          <div class="flex items-center gap-3 px-4 py-3.5 rounded-xl bg-[#F3EFEA]/75 border border-[#E7E2DC] hover:border-[#C47E6A]/60 transition-colors">
+            <i class="devicon-javascript-plain colored text-2xl shrink-0" aria-hidden="true"></i>
+            <span class="text-sm font-semibold text-[#1C1917]">JavaScript</span>
+          </div>
+
+          <div class="flex items-center gap-3 px-4 py-3.5 rounded-xl bg-[#F3EFEA]/75 border border-[#E7E2DC] hover:border-[#C47E6A]/60 transition-colors">
+            <i class="devicon-tailwindcss-original colored text-2xl shrink-0" aria-hidden="true"></i>
+            <span class="text-sm font-semibold text-[#1C1917]">Tailwind CSS</span>
+          </div>
+
+          <div class="flex items-center gap-3 px-4 py-3.5 rounded-xl bg-[#F3EFEA]/75 border border-[#E7E2DC] hover:border-[#C47E6A]/60 transition-colors">
+            <i class="devicon-react-original colored text-2xl shrink-0" aria-hidden="true"></i>
+            <span class="text-sm font-semibold text-[#1C1917]">React</span>
+          </div>
+
+          <div class="flex items-center gap-3 px-4 py-3.5 rounded-xl bg-[#F3EFEA]/75 border border-[#E7E2DC] hover:border-[#C47E6A]/60 transition-colors">
+            <i class="devicon-nextjs-plain text-2xl text-[#1C1917] shrink-0" aria-hidden="true"></i>
+            <span class="text-sm font-semibold text-[#1C1917]">Next.js</span>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Category 2: Backend & Databases -->
+      <div>
+        <h3 class="text-xs font-semibold uppercase tracking-[0.14em] text-[#57534E] mb-4">
+          Backend &amp; Databases
+        </h3>
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3.5 sm:gap-4">
+          
+          <div class="flex items-center gap-3 px-4 py-3.5 rounded-xl bg-[#F3EFEA]/75 border border-[#E7E2DC] hover:border-[#C47E6A]/60 transition-colors">
+            <i class="devicon-nodejs-plain colored text-2xl shrink-0" aria-hidden="true"></i>
+            <span class="text-sm font-semibold text-[#1C1917]">Node.js</span>
+          </div>
+
+          <div class="flex items-center gap-3 px-4 py-3.5 rounded-xl bg-[#F3EFEA]/75 border border-[#E7E2DC] hover:border-[#C47E6A]/60 transition-colors">
+            <i class="devicon-express-original text-2xl text-[#1C1917] shrink-0" aria-hidden="true"></i>
+            <span class="text-sm font-semibold text-[#1C1917]">Express.js</span>
+          </div>
+
+          <div class="flex items-center gap-3 px-4 py-3.5 rounded-xl bg-[#F3EFEA]/75 border border-[#E7E2DC] hover:border-[#C47E6A]/60 transition-colors">
+            <i class="devicon-azuresqldatabase-plain colored text-2xl shrink-0" aria-hidden="true"></i>
+            <span class="text-sm font-semibold text-[#1C1917]">SQL</span>
+          </div>
+
+          <div class="flex items-center gap-3 px-4 py-3.5 rounded-xl bg-[#F3EFEA]/75 border border-[#E7E2DC] hover:border-[#C47E6A]/60 transition-colors">
+            <i class="devicon-postgresql-plain colored text-2xl shrink-0" aria-hidden="true"></i>
+            <span class="text-sm font-semibold text-[#1C1917]">PostgreSQL</span>
+          </div>
+
+          <div class="flex items-center gap-3 px-4 py-3.5 rounded-xl bg-[#F3EFEA]/75 border border-[#E7E2DC] hover:border-[#C47E6A]/60 transition-colors">
+            <i class="devicon-mongodb-plain colored text-2xl shrink-0" aria-hidden="true"></i>
+            <span class="text-sm font-semibold text-[#1C1917]">MongoDB</span>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Category 3: Cloud, AI & Integrations -->
+      <div>
+        <h3 class="text-xs font-semibold uppercase tracking-[0.14em] text-[#57534E] mb-4">
+          Cloud Infrastructure, AI &amp; Integrations
+        </h3>
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3.5 sm:gap-4">
+          
+          <div class="flex items-center gap-3 px-4 py-3.5 rounded-xl bg-[#F3EFEA]/75 border border-[#E7E2DC] hover:border-[#C47E6A]/60 transition-colors">
+            <i class="devicon-amazonwebservices-plain-wordmark colored text-2xl shrink-0" aria-hidden="true"></i>
+            <span class="text-sm font-semibold text-[#1C1917]">AWS</span>
+          </div>
+
+          <div class="flex items-center gap-3 px-4 py-3.5 rounded-xl bg-[#F3EFEA]/75 border border-[#E7E2DC] hover:border-[#C47E6A]/60 transition-colors">
+            <i class="devicon-googlecloud-plain colored text-2xl shrink-0" aria-hidden="true"></i>
+            <span class="text-sm font-semibold text-[#1C1917]">Google Cloud</span>
+          </div>
+
+          <div class="flex items-center gap-3 px-4 py-3.5 rounded-xl bg-[#F3EFEA]/75 border border-[#E7E2DC] hover:border-[#C47E6A]/60 transition-colors">
+            <i class="devicon-azure-plain colored text-2xl shrink-0" aria-hidden="true"></i>
+            <span class="text-sm font-semibold text-[#1C1917]">Microsoft Azure</span>
+          </div>
+
+          <!-- AI Integration (Full-Color Custom Icon) -->
+          <div class="flex items-center gap-3 px-4 py-3.5 rounded-xl bg-[#F3EFEA]/75 border border-[#E7E2DC] hover:border-[#C47E6A]/60 transition-colors">
+            <span class="w-6 h-6 rounded-md bg-gradient-to-br from-[#8B5CF6] to-[#EC4899] text-white flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456z" />
+              </svg>
+            </span>
+            <span class="text-sm font-semibold text-[#1C1917]">AI Integration</span>
+          </div>
+
+          <!-- Custom Chatbots (Full-Color Custom Icon) -->
+          <div class="flex items-center gap-3 px-4 py-3.5 rounded-xl bg-[#F3EFEA]/75 border border-[#E7E2DC] hover:border-[#C47E6A]/60 transition-colors">
+            <span class="w-6 h-6 rounded-md bg-gradient-to-br from-[#0EA5E9] to-[#10B981] text-white flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 01.865-.501 48.172 48.172 0 003.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z" />
+              </svg>
+            </span>
+            <span class="text-sm font-semibold text-[#1C1917]">AI Chatbots</span>
+          </div>
+
+          <!-- REST & Custom APIs (Full-Color Custom Icon) -->
+          <div class="flex items-center gap-3 px-4 py-3.5 rounded-xl bg-[#F3EFEA]/75 border border-[#E7E2DC] hover:border-[#C47E6A]/60 transition-colors">
+            <span class="w-6 h-6 rounded-md bg-gradient-to-br from-[#F59E0B] to-[#EF4444] text-white flex items-center justify-center shrink-0" aria-hidden="true">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244" />
+              </svg>
+            </span>
+            <span class="text-sm font-semibold text-[#1C1917]">Custom APIs</span>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Section 9: FAQ -->
+<section id="faq" class="py-16 sm:py-20 lg:py-24 bg-[#F3EFEA]/45 border-b border-[#E7E2DC]">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+      
+      <!-- Left Column: Intro & Quick Contact Prompt -->
+      <div class="lg:col-span-4">
+        <p class="text-xs font-semibold uppercase tracking-[0.16em] text-[#C47E6A]">
+          FAQ
+        </p>
+        <h2 class="mt-3 text-2xl sm:text-3xl font-bold tracking-tight text-[#1C1917] leading-tight">
+          Common questions before starting a project.
+        </h2>
+        <p class="mt-4 text-sm sm:text-base text-[#57534E] leading-relaxed">
+          Clear answers on timelines, international collaboration, revisions, and launch support. Have a specific requirement?
+        </p>
+        <div class="mt-6">
+          <a
+            href="contact.html"
+            class="inline-flex items-center gap-2 text-sm font-semibold text-[#C47E6A] hover:text-[#B06A56] transition-colors group"
+          >
+            <span>Ask a direct question</span>
+            <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Column: Interactive Accordion -->
+      <div class="lg:col-span-8 space-y-3.5" data-faq-accordion>
+        
+        <!-- FAQ 1 -->
+        <div class="faq-item rounded-xl bg-[#FAF8F6] border border-[#E7E2DC] overflow-hidden transition-colors">
+          <button
+            type="button"
+            class="faq-trigger w-full flex items-center justify-between gap-4 px-6 py-5 text-left cursor-pointer"
+            aria-expanded="true"
+          >
+            <span class="text-base font-semibold text-[#1C1917]">
+              How long does it take to build a website?
+            </span>
+            <span class="faq-icon w-7 h-7 rounded-full bg-[#C47E6A] text-white flex items-center justify-center shrink-0 transition-transform duration-200 rotate-45">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M5 12h14" />
+              </svg>
+            </span>
+          </button>
+          <div class="faq-panel px-6 pb-5 text-sm sm:text-base text-[#57534E] leading-relaxed">
+            A focused landing page typically takes <strong class="font-medium text-[#1C1917]">3 to 5 days</strong>, while a custom multi-page business or portfolio website usually takes <strong class="font-medium text-[#1C1917]">1 to 3 weeks</strong> depending on page count, content readiness, and custom features. You receive a clear timeline before work begins.
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item rounded-xl bg-[#FAF8F6] border border-[#E7E2DC] overflow-hidden transition-colors">
+          <button
+            type="button"
+            class="faq-trigger w-full flex items-center justify-between gap-4 px-6 py-5 text-left cursor-pointer"
+            aria-expanded="false"
+          >
+            <span class="text-base font-semibold text-[#1C1917]">
+              Do you work with international clients outside India?
+            </span>
+            <span class="faq-icon w-7 h-7 rounded-full bg-[#F3EFEA] text-[#1C1917] flex items-center justify-center shrink-0 transition-transform duration-200">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M5 12h14" />
+              </svg>
+            </span>
+          </button>
+          <div class="faq-panel hidden px-6 pb-5 text-sm sm:text-base text-[#57534E] leading-relaxed">
+            Yes. Having delivered 84+ projects globally, I regularly collaborate with businesses in the <strong class="font-medium text-[#1C1917]">USA, UK, Canada, Australia, and India</strong> via email, WhatsApp, and scheduled calls with flexible overlap hours and live preview links throughout development.
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item rounded-xl bg-[#FAF8F6] border border-[#E7E2DC] overflow-hidden transition-colors">
+          <button
+            type="button"
+            class="faq-trigger w-full flex items-center justify-between gap-4 px-6 py-5 text-left cursor-pointer"
+            aria-expanded="false"
+          >
+            <span class="text-base font-semibold text-[#1C1917]">
+              How is pricing determined for a project?
+            </span>
+            <span class="faq-icon w-7 h-7 rounded-full bg-[#F3EFEA] text-[#1C1917] flex items-center justify-center shrink-0 transition-transform duration-200">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M5 12h14" />
+              </svg>
+            </span>
+          </button>
+          <div class="faq-panel hidden px-6 pb-5 text-sm sm:text-base text-[#57534E] leading-relaxed">
+            Every quote is based on your exact scope—number of pages, custom UI requirements, integrations (such as AI chatbots, APIs, or forms), and timeline. Once you share your goals, you receive a transparent, fixed project quote with zero hidden fees.
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item rounded-xl bg-[#FAF8F6] border border-[#E7E2DC] overflow-hidden transition-colors">
+          <button
+            type="button"
+            class="faq-trigger w-full flex items-center justify-between gap-4 px-6 py-5 text-left cursor-pointer"
+            aria-expanded="false"
+          >
+            <span class="text-base font-semibold text-[#1C1917]">
+              Can you redesign or speed up an existing website?
+            </span>
+            <span class="faq-icon w-7 h-7 rounded-full bg-[#F3EFEA] text-[#1C1917] flex items-center justify-center shrink-0 transition-transform duration-200">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M5 12h14" />
+              </svg>
+            </span>
+          </button>
+          <div class="faq-panel hidden px-6 pb-5 text-sm sm:text-base text-[#57534E] leading-relaxed">
+            Absolutely. If your current site feels outdated, loads slowly, or struggles on mobile devices, I can rebuild the frontend with clean, modern code while preserving your core content and improving user experience.
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-item rounded-xl bg-[#FAF8F6] border border-[#E7E2DC] overflow-hidden transition-colors">
+          <button
+            type="button"
+            class="faq-trigger w-full flex items-center justify-between gap-4 px-6 py-5 text-left cursor-pointer"
+            aria-expanded="false"
+          >
+            <span class="text-base font-semibold text-[#1C1917]">
+              Do you assist with domain setup, hosting, and post-launch support?
+            </span>
+            <span class="faq-icon w-7 h-7 rounded-full bg-[#F3EFEA] text-[#1C1917] flex items-center justify-center shrink-0 transition-transform duration-200">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M5 12h14" />
+              </svg>
+            </span>
+          </button>
+          <div class="faq-panel hidden px-6 pb-5 text-sm sm:text-base text-[#57534E] leading-relaxed">
+            Yes. I help connect your custom domain, deploy your website to fast, reliable hosting (such as Cloudflare Pages, AWS, or Vercel), verify mobile responsiveness, and provide ongoing maintenance or updates whenever you need them.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Section 10: Book a Meeting / Project Consultation CTA -->
+<section id="book-meeting" class="py-16 sm:py-20 lg:py-24 bg-[#FAF8F6]">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="rounded-3xl bg-[#1C1917] text-[#FAF8F6] p-7 sm:p-10 lg:p-14 shadow-sm overflow-hidden relative">
+      
+      <!-- Subtle Warm Accent Glow -->
+      <div
+        class="hidden lg:block absolute -top-24 -right-24 w-80 h-80 rounded-full bg-[#C47E6A]/15 blur-3xl pointer-events-none"
+        aria-hidden="true"
+      ></div>
+
+      <div class="relative grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Left Column: Invitation & Direct Contact Channels -->
+        <div class="lg:col-span-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/8 border border-white/15 mb-6">
+            <span class="w-2 h-2 rounded-full bg-[#C47E6A]"></span>
+            <span class="text-xs font-medium tracking-wide text-[#E7E2DC]">
+              Free 20-Minute Consultation • No Obligation
+            </span>
+          </div>
+
+          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-white leading-tight">
+            Ready to build or upgrade your website?
+            <span class="text-[#C47E6A]">Book a quick meeting.</span>
+          </h2>
+
+          <p class="mt-4 text-sm sm:text-base text-[#D6CFC7] leading-relaxed">
+            Let’s discuss your goals, timeline, and best technical approach—whether you are in India, the USA, UK, Canada, or Australia. You will walk away with a clear roadmap and fixed quote.
+          </p>
+
+          <!-- Key Reassurances -->
+          <ul class="mt-6 space-y-2.5 text-sm text-[#E7E2DC]">
+            <li class="flex items-center gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-[#C47E6A]/20 text-[#C47E6A] flex items-center justify-center shrink-0">✓</span>
+              <span>Direct 1-on-1 call with Jaypal Dhapa (no sales middlemen)</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-[#C47E6A]/20 text-[#C47E6A] flex items-center justify-center shrink-0">✓</span>
+              <span>Flexible scheduling across IST, EST, GMT &amp; AEST timezones</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-[#C47E6A]/20 text-[#C47E6A] flex items-center justify-center shrink-0">✓</span>
+              <span>Response guaranteed within 12 hours</span>
+            </li>
+          </ul>
+
+          <!-- Direct Channels Row (Replace href placeholders with your real handles) -->
+          <div class="mt-8 pt-7 border-t border-white/12 flex flex-wrap items-center gap-4 text-xs sm:text-sm">
+            <a
+              href="mailto:hello@jaypaldhapa.me"
+              class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-white/8 hover:bg-white/14 text-white transition-colors"
+            >
+              <span class="text-[#C47E6A] font-semibold">Email:</span>
+              <span>hello@jaypaldhapa.me</span>
+            </a>
+
+            <a
+              href="https://linkedin.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-white/8 hover:bg-white/14 text-[#E7E2DC] hover:text-white transition-colors"
+            >
+              <span>LinkedIn</span>
+              <span>↗</span>
+            </a>
+
+            <a
+              href="https://github.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-white/8 hover:bg-white/14 text-[#E7E2DC] hover:text-white transition-colors"
+            >
+              <span>GitHub</span>
+              <span>↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive Quick Meeting Scheduler Card -->
+        <div class="lg:col-span-6">
+          <form
+            id="quick-meeting-form"
+            class="rounded-2xl bg-[#FAF8F6] text-[#1C1917] p-6 sm:p-8 border border-[#E7E2DC] space-y-5"
+          >
+            <div class="flex items-center justify-between border-b border-[#E7E2DC] pb-4">
+              <div>
+                <h3 class="text-lg font-bold text-[#1C1917]">Schedule Your Discovery Call</h3>
+                <p class="text-xs text-[#57534E] mt-0.5">Select your preferred format and time window</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-md bg-[#C47E6A]/15 text-[#C47E6A] text-xs font-semibold">
+                20 Min
+              </span>
+            </div>
+
+            <!-- Name & Business -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="meeting-name" class="block text-xs font-semibold text-[#1C1917] mb-1.5">
+                  Your Name *
+                </label>
+                <input
+                  type="text"
+                  id="meeting-name"
+                  required
+                  placeholder="John Smith"
+                  class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-[#D6CFC7] text-sm text-[#1C1917] placeholder:text-[#A8A29E] focus:outline-none focus:border-[#C47E6A]"
+                />
+              </div>
+
+              <div>
+                <label for="meeting-region" class="block text-xs font-semibold text-[#1C1917] mb-1.5">
+                  Country / Timezone
+                </label>
+                <select
+                  id="meeting-region"
+                  class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-[#D6CFC7] text-sm text-[#1C1917] focus:outline-none focus:border-[#C47E6A]"
+                >
+                  <option value="USA / Canada (EST/PST)">USA / Canada</option>
+                  <option value="UK / Europe (GMT/CET)">UK / Europe</option>
+                  <option value="Australia (AEST)">Australia</option>
+                  <option value="India (IST)">India (IST)</option>
+                  <option value="Other Region">Other Region</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Preferred Platform & Time Window -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="meeting-platform" class="block text-xs font-semibold text-[#1C1917] mb-1.5">
+                  Meeting Platform
+                </label>
+                <select
+                  id="meeting-platform"
+                  class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-[#D6CFC7] text-sm text-[#1C1917] focus:outline-none focus:border-[#C47E6A]"
+                >
+                  <option value="Google Meet">Google Meet (Video / Audio)</option>
+                  <option value="Zoom Call">Zoom Call</option>
+                  <option value="WhatsApp Call / Chat">WhatsApp Call / Chat</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="meeting-slot" class="block text-xs font-semibold text-[#1C1917] mb-1.5">
+                  Preferred Time Window
+                </label>
+                <select
+                  id="meeting-slot"
+                  class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-[#D6CFC7] text-sm text-[#1C1917] focus:outline-none focus:border-[#C47E6A]"
+                >
+                  <option value="Morning (9:00 AM – 12:00 PM)">Morning (9 AM – 12 PM)</option>
+                  <option value="Afternoon (12:00 PM – 4:00 PM)">Afternoon (12 PM – 4 PM)</option>
+                  <option value="Evening (5:00 PM – 9:00 PM)">Evening (5 PM – 9 PM)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Brief Project Note -->
+            <div>
+              <label for="meeting-topic" class="block text-xs font-semibold text-[#1C1917] mb-1.5">
+                What would you like to build? *
+              </label>
+              <input
+                type="text"
+                id="meeting-topic"
+                required
+                placeholder="e.g., Business website, landing page, redesign, AI chatbot..."
+                class="w-full px-3.5 py-2.5 rounded-lg bg-white border border-[#D6CFC7] text-sm text-[#1C1917] placeholder:text-[#A8A29E] focus:outline-none focus:border-[#C47E6A]"
+              />
+            </div>
+
+            <!-- Dual Action Buttons (WhatsApp Instant Booking or Email) -->
+            <div class="pt-1 grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <button
+                type="submit"
+                data-booking-channel="whatsapp"
+                class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg bg-[#C47E6A] text-white text-sm font-semibold hover:bg-[#B06A56] transition-colors cursor-pointer"
+              >
+                <span>Book via WhatsApp</span>
+                <span>→</span>
+              </button>
+
+              <button
+                type="button"
+                data-booking-channel="email"
+                class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg bg-white border border-[#D6CFC7] text-[#1C1917] text-sm font-semibold hover:bg-[#F3EFEA] hover:border-[#C47E6A] transition-colors cursor-pointer"
+              >
+                <span>Book via Email</span>
+              </button>
+            </div>
+
+            <p class="text-[11px] text-center text-[#57534E]">
+              Or visit the <a href="contact.html" class="underline text-[#1C1917] hover:text-[#C47E6A]">full contact page</a> for detailed project briefs.
+            </p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
   </main>
+
+  <!-- Shared Footer -->
+  <div id="footer-placeholder"></div>
 
   <!-- Scripts -->
   <script src="js/main.js"></script>
