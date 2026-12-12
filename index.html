@@ -1,66 +1,124 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jaypal Dhapa | Portfolio</title>
-    <meta name="description" content="Personal portfolio of Jaypal Dhapa, a web developer.">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jaypal Dhapa — Freelance Web Developer</title>
+  <meta
+    name="description"
+    content="Freelance web developer building modern, fast, conversion-focused websites for businesses in India, USA, UK, Canada, and Australia."
+  />
+
+  <!-- Google Font: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN (v4 Browser Build) -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/style.css" />
 </head>
-<body>
+<body class="bg-[#FAF8F6] text-[#1C1917] antialiased selection:bg-[#C47E6A]/20 selection:text-[#1C1917]">
 
-    <header>
-        <nav class="navbar">
-            <a href="#" class="logo">Jaypal. dhapa</a>
+  <!-- Shared Navbar -->
+  <div id="navbar-placeholder"></div>
 
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main>
-        <section class="hero" id="home">
-            <p class="intro">HELLO, I'M</p>
-            <h1>Jaypal Dhapa</h1>
-            <h2>I'm a Web Developer.</h2>
-            <p class="description">
-                I build modern, responsive and user-friendly
-                websites using web technologies.
-            </p>
-
-            <a href="#projects" class="btn">View My Work</a>
-        </section>
-
-        <section class="section" id="about">
-            <h2>About Me</h2>
-            <p>
-                I'm a web developer passionate about building
-                useful and beautiful web experiences.
-            </p>
-        </section>
-
-        <section class="section" id="projects">
-            <h2>My Projects</h2>
-            <div class="project">
-                <h3>My First Project</h3>
-                <p>A simple website built using HTML and CSS.</p>
+  <!-- Main Content Area (We will build Hero next) -->
+  <main id="main-content">
+    <!-- Hero Section -->
+<section class="relative overflow-hidden py-14 sm:py-20 lg:py-28 border-b border-[#E7E2DC]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+        
+        <!-- Left Column: Value Proposition & CTAs -->
+        <div class="lg:col-span-7 text-left">
+          
+  
+          <!-- Main Headline -->
+          <h1 class="text-3xl sm:text-4xl lg:text-[3.25rem] font-bold tracking-tight text-[#1C1917] leading-[1.14]">
+            Modern, fast websites that help your business
+            <span class="text-[#C47E6A]">build trust and win clients.</span>
+          </h1>
+  
+          <!-- Supporting Value Proposition -->
+          <p class="mt-6 text-base sm:text-lg text-[#57534E] leading-relaxed max-w-2xl">
+            Hi, I’m <strong class="font-semibold text-[#1C1917]">Jaypal Dhapa</strong> — a freelance web developer with 2+ years of experience crafting clean, responsive, and conversion-focused websites for businesses across India, the USA, UK, Canada, and Australia.
+          </p>
+  
+          <!-- Primary & Secondary CTA Buttons -->
+          <div class="mt-8 sm:mt-10 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+            <a
+              href="contact.html"
+              class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg bg-[#C47E6A] text-white text-sm sm:text-base font-medium hover:bg-[#B06A56] transition-colors shadow-xs"
+            >
+              <span>Start a Project</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </a>
+  
+            <a
+              href="projects.html"
+              class="inline-flex items-center justify-center px-7 py-3.5 rounded-lg bg-transparent border border-[#D6CFC7] text-[#1C1917] text-sm sm:text-base font-medium hover:bg-[#F3EFEA] hover:border-[#C47E6A] transition-colors"
+            >
+              Explore Projects
+            </a>
+          </div>
+  
+          <!-- Credibility Strip -->
+          <div class="mt-10 pt-8 border-t border-[#E7E2DC] grid grid-cols-3 gap-4 sm:gap-8 max-w-lg">
+            <div>
+              <p class="text-xl sm:text-2xl font-bold text-[#1C1917]">2+ Years</p>
+              <p class="mt-0.5 text-xs sm:text-sm text-[#57534E]">Web Development</p>
             </div>
-        </section>
+            <div>
+              <p class="text-xl sm:text-2xl font-bold text-[#1C1917]">100%</p>
+              <p class="mt-0.5 text-xs sm:text-sm text-[#57534E]">Responsive &amp; Fast</p>
+            </div>
+            <div>
+              <p class="text-xl sm:text-2xl font-bold text-[#1C1917]">Global</p>
+              <p class="mt-0.5 text-xs sm:text-sm text-[#57534E]">IN • US • UK • CA • AU</p>
+            </div>
+          </div>
+  
+        </div>
+  
+        <!-- Right Column: Profile Portrait -->
+       <!-- Right Column: Clean Circular Profile Portrait -->
+      <div class="lg:col-span-5 flex flex-col items-center lg:items-end">
+        <div class="flex flex-col items-center">
+          <!-- Circular Photo Frame -->
+          <div class="relative w-64 h-64 sm:w-80 sm:h-80 lg:w-[21rem] lg:h-[21rem] rounded-full p-2 bg-[#FAF8F6] border-2 border-[#C47E6A]/45 shadow-sm">
+            <div class="w-full h-full rounded-full overflow-hidden bg-[#F3EFEA] border border-[#E7E2DC]">
+              <img
+                src="/aceets/profile-2.png"
+                alt="Jaypal Dhapa — Freelance Web Developer"
+                class="w-full h-full object-cover object-top"
+              />
+            </div>
+          </div>
 
-        <section class="section" id="contact">
-            <h2>Contact Me</h2>
-            <p>Email: your-email@example.com</p>
-        </section>
-    </main>
+          <!-- Minimal Centered Identity Pill -->
+          <div class="mt-5 inline-flex items-center gap-3 px-4 py-2 rounded-full bg-[#F3EFEA] border border-[#E7E2DC]">
+            <span class="w-2 h-2 rounded-full bg-[#C47E6A]"></span>
+            <p class="text-xs sm:text-sm font-medium text-[#1C1917]">
+              Jaypal Dhapa <span class="text-[#57534E] font-normal">• jaypaldhapa.me</span>
+            </p>
+          </div>
+        </div>
+      </div>
+  
+      </div>
+    </div>
+  </section>
+  </main>
 
-    <footer>
-        <p>© 2026 Jaypal Dhapa. All rights reserved. updated</p>
-    </footer>
-
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
 </body>
 </html>
